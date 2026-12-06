@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "energy-bench-check"
+version = "0.1.0"
+description = "Check saved Chicago energy benchmarking data for structural and arithmetic errors."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["energy", "benchmarking", "chicago", "validation", "csv"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+dependencies = []
+
+[project.scripts]
+energy-bench-check = "energy_bench_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/energy-bench-check"
+Repository = "https://github.com/bde-labs/energy-bench-check"
+Issues = "https://github.com/bde-labs/energy-bench-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["energy_bench_check*"]
